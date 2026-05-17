@@ -1,0 +1,5 @@
+{
+    "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJiQHRlc3QuY29tIiwiaWF0IjoxNzc5MDQ0MjE5LCJleHAiOjE3NzkxMzA2MTl9._gtDm1JSaM105cdP3FE9D6XwxN8xC6el1CiY6ajSJDQ",
+    "name": "Bhuvanesh",
+    "email": "b@test.com"
+}
